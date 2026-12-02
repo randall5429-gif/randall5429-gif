@@ -8,4 +8,9 @@ I build reliable, low-latency backend systems, automated data pipelines, and pro
 
 *(Note: Core enterprise systems remain in private repositories to protect company IP 
 
-#### Core Stack * *Languages:* Python, TypeScript, JavaScript, C++, Rust, SQL, Bash * *Backend & Web:* FastAPI, Flask, Node.js, React.js, REST APIs, WebAssembly (Pyodide) * *Systems & Data:* PostgreSQL, MySQL/MariaDB, SQLite, Linux/Windows Server Admin, TCP/UDP Sockets, Multi-Threading, OBS Studio * *AI Workflow:* Claude Code, Cursor, LLM Orchestration & Automated Testing 
+#### Core Stack
+
+* *Languages:* Python, TypeScript, JavaScript, C++, Rust, SQL, Bash
+* *Backend & Web:* FastAPI, Flask, Node.js, React.js, REST APIs, WebAssembly (Pyodide)
+* *Systems & Data:* PostgreSQL, MySQL/MariaDB, SQLite, Linux/Windows Server Admin, TCP/UDP Sockets, Multi-Threading, OBS Studio
+* *AI Workflow:* Claude Code, Cursor, LLM Orchestration & Automated Testing
